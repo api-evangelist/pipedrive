@@ -1,4 +1,4 @@
-# Pipedrive (pipedrive)
+# Pipedrive
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,418 +66,251 @@
 
 Pipedrive is a sales CRM and pipeline management tool focused on small and mid-market teams. The Pipedrive REST API exposes deals, persons, organizations, activities, leads, products, pipelines, stages, mail, calls, files, notes, users, permissions, filters, goals, subscriptions, and webhooks.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/pipedrive/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/pipedrive/refs/heads/main/apis.yml)
+**Areas:** CRM · Sales · Pipeline Management · Software-as-a-Service · Small Business
+
+## Pipedrive on APIs.io
+
+Everything profiled for Pipedrive is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pipedrive/](https://apis.io/providers/pipedrive/)** — or go straight to one of the APIs or properties below.
+
+### APIs (48)
+
+- [Pipedrive Activities API](https://apis.io/apis/pipedrive/pipedrive-activities-api/) — Activities are appointments/tasks/events on a calendar that can be associated with a deal, a lead, a person and an organization. Activities can be of…
+- [Pipedrive ActivityFields API](https://apis.io/apis/pipedrive/pipedrive-activityfields-api/) — Activity fields represent different fields that an activity has.
+- [Pipedrive Beta API](https://apis.io/apis/pipedrive/pipedrive-beta-api/) — Beta endpoints are endpoints that may have changes without a regular 60-90 day notice period.
+- [Pipedrive Billing API](https://apis.io/apis/pipedrive/pipedrive-billing-api/) — Billing is responsible for handling your subscriptions, payments, plans and add-ons.
+- [Pipedrive Channels API](https://apis.io/apis/pipedrive/pipedrive-channels-api/) — Channels API allows you to integrate your existing messaging channels into Pipedrive through [Messaging app…
+- [Pipedrive Currencies API](https://apis.io/apis/pipedrive/pipedrive-currencies-api/) — Supported currencies which can be used to represent the monetary value of a deal, or a value of any monetary type custom field. The `Currency.code` field…
+- [Pipedrive DealFields API](https://apis.io/apis/pipedrive/pipedrive-dealfields-api/) — Deal fields represent the near-complete schema for a deal in the context of the company of the authorized user. Each company can have a different schema for…
+- [Pipedrive DealInstallments API](https://apis.io/apis/pipedrive/pipedrive-dealinstallments-api/) — Deal installments are scheduled payment entries attached to a deal, enabling split payment arrangements.
+- [Pipedrive DealProducts API](https://apis.io/apis/pipedrive/pipedrive-dealproducts-api/) — Deal products are goods or services attached to a deal. Each deal product links a product to a deal with configurable quantity, pricing, and discounts, and…
+- [Pipedrive Deals API](https://apis.io/apis/pipedrive/pipedrive-deals-api/) — Deals represent ongoing, lost or won sales to an organization or to a person. Each deal has a monetary value and must be placed in a stage. Deals can be…
+- [Pipedrive Files API](https://apis.io/apis/pipedrive/pipedrive-files-api/) — Files are documents of any kind (images, spreadsheets, text files, etc.) that are uploaded to Pipedrive, and usually associated with a particular deal,…
+- [Pipedrive Filters API](https://apis.io/apis/pipedrive/pipedrive-filters-api/) — Each filter is essentially a set of data validation conditions. A filter of the same kind can be applied when fetching a list of deals, leads, persons,…
+- [Pipedrive Goals API](https://apis.io/apis/pipedrive/pipedrive-goals-api/) — Goals help your team meet your sales targets. There are three types of goals - company, team and user.
+- [Pipedrive ItemSearch API](https://apis.io/apis/pipedrive/pipedrive-itemsearch-api/) — Ordered reference objects, pointing to either deals, persons, organizations, leads, products, files or mail attachments.
+- [Pipedrive LeadLabels API](https://apis.io/apis/pipedrive/pipedrive-leadlabels-api/) — Lead labels allow you to visually categorize your leads. There are three default lead labels: hot, cold, and warm, but you can add as many new custom labels…
+- [Pipedrive Leads API](https://apis.io/apis/pipedrive/pipedrive-leads-api/) — Leads are potential deals stored in Leads Inbox before they are archived or converted to a deal. Each lead needs to be named (using the `title` field) and…
+- [Pipedrive LegacyTeams API](https://apis.io/apis/pipedrive/pipedrive-legacyteams-api/) — Legacy teams allow you to form groups of users withing the organization for more efficient management. Previously Legacy Teams were called Teams and…
+- [Pipedrive Mailbox API](https://apis.io/apis/pipedrive/pipedrive-mailbox-api/) — Mailbox was designed to be the email control hub inside Pipedrive. Pipedrive supports all major providers (including Gmail, Outlook and also custom…
+- [Pipedrive Meetings API](https://apis.io/apis/pipedrive/pipedrive-meetings-api/) — Meetings API allows integrating video calling apps into Pipedrive through [Video Calling App…
+- [Pipedrive NoteFields API](https://apis.io/apis/pipedrive/pipedrive-notefields-api/) — Note fields represent different fields that a note has.
+- [Pipedrive Notes API](https://apis.io/apis/pipedrive/pipedrive-notes-api/) — Notes are pieces of textual (HTML-formatted) information that can be attached to deals, persons and organizations. Notes are usually displayed in the UI in…
+- [Pipedrive OrganizationRelationships API](https://apis.io/apis/pipedrive/pipedrive-organizationrelationships-api/) — Organization relationships represent how different organizations are related to each other. The relationship can be hierarchical (parent-child companies) or…
+- [Pipedrive Organizations API](https://apis.io/apis/pipedrive/pipedrive-organizations-api/) — Organizations are companies and other kinds of organizations you are making deals with. Persons can be associated with organizations so that each…
+- [Pipedrive PersonFields API](https://apis.io/apis/pipedrive/pipedrive-personfields-api/) — Person fields represent the near-complete schema for a person in the context of the company of the authorized user. Each company can have a different schema…
+- [Pipedrive Persons API](https://apis.io/apis/pipedrive/pipedrive-persons-api/) — Persons are your contacts, the customers you are doing deals with. Each person can belong to an organization. Persons should not be confused with users.
+- [Pipedrive Pipelines API](https://apis.io/apis/pipedrive/pipedrive-pipelines-api/) — Pipelines are essentially ordered collections of stages.
+- [Pipedrive Products API](https://apis.io/apis/pipedrive/pipedrive-products-api/) — Products are the goods or services you are dealing with. Each product can have N different price points - firstly, each product can have a price in N…
+- [Pipedrive ProjectBoards API](https://apis.io/apis/pipedrive/pipedrive-projectboards-api/) — Project boards are used to organize projects into different phases. Each board contains phases that define the workflow for projects.
+- [Pipedrive ProjectFields API](https://apis.io/apis/pipedrive/pipedrive-projectfields-api/) — Project fields represent the schema for a project in the context of the company of the authorized user. Each company can have a different schema for their…
+- [Pipedrive Projects API](https://apis.io/apis/pipedrive/pipedrive-projects-api/) — Projects represent ongoing, completed or canceled projects attached to an organization, person or to deals. Each project has an owner and must be placed in…
+- [Pipedrive Recents API](https://apis.io/apis/pipedrive/pipedrive-recents-api/) — Recent changes across all item types in Pipedrive (deals, persons, etc).
+- [Pipedrive Roles API](https://apis.io/apis/pipedrive/pipedrive-roles-api/) — Roles are a part of the Visibility groups’ feature that allow the admin user to categorize other users and dictate what items they will be allowed access to…
+- [Pipedrive Stages API](https://apis.io/apis/pipedrive/pipedrive-stages-api/) — Stage is a logical component of a pipeline, and essentially a bucket that can hold a number of deals. In the context of the pipeline a stage belongs to, it…
+- [Pipedrive Tasks API](https://apis.io/apis/pipedrive/pipedrive-tasks-api/) — Tasks represent actions that need to be completed and must be associated with a project. Tasks have an optional due date, can be assigned to a user and can…
+- [Pipedrive UserConnections API](https://apis.io/apis/pipedrive/pipedrive-userconnections-api/) — Manage user connections.
+- [Pipedrive Users API](https://apis.io/apis/pipedrive/pipedrive-users-api/) — Users are people with access to your Pipedrive account. A user may belong to one or many Pipedrive accounts, so deleting a user from one Pipedrive account…
+- [Pipedrive Webhooks API](https://apis.io/apis/pipedrive/pipedrive-webhooks-api/) — See <a href="https://pipedrive.readme.io/docs/guide-for-webhooks-v2?ref=api_reference" target="_blank" rel="noopener noreferrer">the guide for Webhooks</a>…
+- [Pipedrive OAUTH API](https://apis.io/apis/pipedrive/pipedrive-oauth-api/) — Using OAuth 2.0 is necessary for developing apps that are available in the Pipedrive Marketplace. Authorization via OAuth 2.0 is a well-known and stable way…
+- [Pipedrive Activity Types API](https://apis.io/apis/pipedrive/pipedrive-activity-types-api/) — Activity types represent different kinds of activities that can be stored.
+- [Pipedrive Call Logs API](https://apis.io/apis/pipedrive/pipedrive-call-logs-api/) — Call logs describe the outcome of a phone call managed by an integrated provider. Since these logs are also considered activities, they can be associated…
+- [Pipedrive Lead Fields API](https://apis.io/apis/pipedrive/pipedrive-lead-fields-api/) — Lead fields represent the near-complete schema for a lead in the context of the company of the authorized user.
+- [Pipedrive Lead Sources API](https://apis.io/apis/pipedrive/pipedrive-lead-sources-api/) — A lead source indicates where your lead came from. Currently, these are the possible lead sources: `Manually created`, `Deal`, `Web forms`, `Prospector`,…
+- [Pipedrive Organization Fields API](https://apis.io/apis/pipedrive/pipedrive-organization-fields-api/) — Organization fields represent the near-complete schema for an organization in the context of the company of the authorized user.
+- [Pipedrive Permission Sets API](https://apis.io/apis/pipedrive/pipedrive-permission-sets-api/) — Permission sets define what users in the account can do: which actions they are allowed to perform and which features they can access.
+- [Pipedrive Product Fields API](https://apis.io/apis/pipedrive/pipedrive-product-fields-api/) — Product fields represent the near-complete schema for a product in the context of the company of the authorized user.
+- [Pipedrive Project Phases API](https://apis.io/apis/pipedrive/pipedrive-project-phases-api/) — Project phases represent the stages within a project board. Each phase belongs to a board and defines a step in the project workflow.
+- [Pipedrive Project Templates API](https://apis.io/apis/pipedrive/pipedrive-project-templates-api/) — Project templates allow you to have reusable and dynamic structure to simplify creation of a project. Project template can contain information about…
+- [Pipedrive User Settings API](https://apis.io/apis/pipedrive/pipedrive-user-settings-api/) — View user settings.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Pipedrive Webhooks v2](https://apis.io/asyncapis/pipedrive/pipedrive-webhooks-v2-asyncapi/)
+
+#### Event channels (48)
+
+Individual events and webhooks the provider emits.
+
+- [change.activity](https://apis.io/channels/pipedrive/change-activity/)
+- [change.board](https://apis.io/channels/pipedrive/change-board/)
+- [change.deal](https://apis.io/channels/pipedrive/change-deal/)
+- [change.deal_installment](https://apis.io/channels/pipedrive/change-deal-installment/)
+- [change.deal_product](https://apis.io/channels/pipedrive/change-deal-product/)
+- [change.lead](https://apis.io/channels/pipedrive/change-lead/)
+- [change.note](https://apis.io/channels/pipedrive/change-note/)
+- [change.organization](https://apis.io/channels/pipedrive/change-organization/)
+- [change.person](https://apis.io/channels/pipedrive/change-person/)
+- [change.phase](https://apis.io/channels/pipedrive/change-phase/)
+- [change.pipeline](https://apis.io/channels/pipedrive/change-pipeline/)
+- [change.product](https://apis.io/channels/pipedrive/change-product/)
+- [change.project](https://apis.io/channels/pipedrive/change-project/)
+- [change.stage](https://apis.io/channels/pipedrive/change-stage/)
+- [change.task](https://apis.io/channels/pipedrive/change-task/)
+- [change.user](https://apis.io/channels/pipedrive/change-user/)
+- [create.activity](https://apis.io/channels/pipedrive/create-activity/)
+- [create.board](https://apis.io/channels/pipedrive/create-board/)
+- [create.deal](https://apis.io/channels/pipedrive/create-deal/)
+- [create.deal_installment](https://apis.io/channels/pipedrive/create-deal-installment/)
+- [create.deal_product](https://apis.io/channels/pipedrive/create-deal-product/)
+- [create.lead](https://apis.io/channels/pipedrive/create-lead/)
+- [create.note](https://apis.io/channels/pipedrive/create-note/)
+- [create.organization](https://apis.io/channels/pipedrive/create-organization/)
+- [create.person](https://apis.io/channels/pipedrive/create-person/)
+- …and 23 more published on APIs.io
+
+#### GraphQL (1)
+
+GraphQL schemas.
 
-## Tags
+- [Moved to /providers/pipedrive/](https://apis.io/graphqls/pipedrive/pipedrive-graphql/)
 
-- CRM
-- Sales
-- Pipeline Management
-- SaaS
-- Small Business
+#### Agentic access (1)
 
-## Timestamps
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- **Created:** 2026-05-08
-- **Modified:** 2026-05-30
+- [Pipedrive Agentic Access](https://apis.io/agentic-access/pipedrive/pipedrive-agentic-access/)
 
-## APIs
+#### Collections (98)
 
-### Pipedrive Deals API
+Postman and Open Collection request collections.
 
-Manage deals — the core sales-pipeline entity. Create, retrieve, update, search, and merge deals; advance them through pipeline stages and track value, status, and probability.
+- [Pipedrive API v1 Activities API](https://apis.io/collections/pipedrive/open-pipedrive-activities-api/)
+- [Pipedrive API v1 Activities ActivityFields API](https://apis.io/collections/pipedrive/open-pipedrive-activityfields-api/)
+- [Pipedrive API v1 Activities ActivityTypes API](https://apis.io/collections/pipedrive/open-pipedrive-activitytypes-api/)
+- [Pipedrive API v1 Activities Beta API](https://apis.io/collections/pipedrive/open-pipedrive-beta-api/)
+- [Pipedrive API v1 Activities Billing API](https://apis.io/collections/pipedrive/open-pipedrive-billing-api/)
+- [Pipedrive API v1 Activities CallLogs API](https://apis.io/collections/pipedrive/open-pipedrive-calllogs-api/)
+- [Pipedrive API v1 Activities Channels API](https://apis.io/collections/pipedrive/open-pipedrive-channels-api/)
+- [Pipedrive API v1 Activities Currencies API](https://apis.io/collections/pipedrive/open-pipedrive-currencies-api/)
+- [Pipedrive API v1 Activities DealFields API](https://apis.io/collections/pipedrive/open-pipedrive-dealfields-api/)
+- [Pipedrive API v1 Activities DealInstallments API](https://apis.io/collections/pipedrive/open-pipedrive-dealinstallments-api/)
+- [Pipedrive API v1 Activities DealProducts API](https://apis.io/collections/pipedrive/open-pipedrive-dealproducts-api/)
+- [Pipedrive API v1 Activities Deals API](https://apis.io/collections/pipedrive/open-pipedrive-deals-api/)
+- [Pipedrive API v1 Activities Files API](https://apis.io/collections/pipedrive/open-pipedrive-files-api/)
+- [Pipedrive API v1 Activities Filters API](https://apis.io/collections/pipedrive/open-pipedrive-filters-api/)
+- [Pipedrive API v1 Activities Goals API](https://apis.io/collections/pipedrive/open-pipedrive-goals-api/)
+- [Pipedrive API v1 Activities ItemSearch API](https://apis.io/collections/pipedrive/open-pipedrive-itemsearch-api/)
+- [Pipedrive API v1 Activities LeadFields API](https://apis.io/collections/pipedrive/open-pipedrive-leadfields-api/)
+- [Pipedrive API v1 Activities LeadLabels API](https://apis.io/collections/pipedrive/open-pipedrive-leadlabels-api/)
+- [Pipedrive API v1 Activities Leads API](https://apis.io/collections/pipedrive/open-pipedrive-leads-api/)
+- [Pipedrive API v1 Activities LeadSources API](https://apis.io/collections/pipedrive/open-pipedrive-leadsources-api/)
+- [Pipedrive API v1 Activities LegacyTeams API](https://apis.io/collections/pipedrive/open-pipedrive-legacyteams-api/)
+- [Pipedrive API v1 Activities Mailbox API](https://apis.io/collections/pipedrive/open-pipedrive-mailbox-api/)
+- [Pipedrive API v1 Activities Meetings API](https://apis.io/collections/pipedrive/open-pipedrive-meetings-api/)
+- [Pipedrive API v1 Activities NoteFields API](https://apis.io/collections/pipedrive/open-pipedrive-notefields-api/)
+- [Pipedrive API v1 Activities Notes API](https://apis.io/collections/pipedrive/open-pipedrive-notes-api/)
+- …and 73 more published on APIs.io
 
-#### Tags
+#### Governance rules (1)
 
-- Deals
-- Pipeline
+Spectral rulesets for the provider's contracts.
 
-#### Properties
+- [Pipedrive — asyncapi rules](https://apis.io/rules/pipedrive/pipedrive-asyncapi-spectral-rules/)
 
-- [Documentation](https://developers.pipedrive.com/)
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Deals)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [OpenAPI](openapi/pipedrive-v2-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v2.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v2.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Security (2)
 
-### Pipedrive Leads API
+Authentication, trust centre, and vulnerability disclosure.
 
-Manage leads — pre-qualified deal candidates living in the Leads Inbox before being converted to deals.
+- [Pipedrive Authentication](https://apis.io/security/pipedrive/pipedrive-authentication/)
+- [Pipedrive Domain Security](https://apis.io/security/pipedrive/pipedrive-domain-security/)
 
-#### Tags
+#### OAuth scopes (1)
 
-- Leads
+The permissions the API asks for.
 
-#### Properties
+- [Pipedrive Scopes](https://apis.io/scopes/pipedrive/pipedrive-scopes/)
 
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Leads)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [OpenAPI](openapi/pipedrive-v2-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v2.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v2.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Plans and pricing (2)
 
-### Pipedrive Persons API
+Published plans, tiers and prices.
 
-Manage person (contact) records — names, emails, phones, social profiles — associated with deals and organizations.
+- [Pipedrive Plans Pricing](https://apis.io/plans/pipedrive/pipedrive-plans-pricing/)
+- [Pipedrive Price Estimates](https://apis.io/plans/pipedrive/pipedrive-price-estimates/)
 
-#### Tags
+#### Rate limits (1)
 
-- Persons
-- Contacts
+Published request limits.
 
-#### Properties
+- [Pipedrive Rate Limits](https://apis.io/rate-limits/pipedrive/pipedrive-rate-limits/)
 
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Persons)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [OpenAPI](openapi/pipedrive-v2-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v2.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v2.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### FinOps (1)
 
-### Pipedrive Organizations API
+What the API costs to run, by operation.
 
-Manage organization (company) records that group persons and deals under a single business relationship.
+- [Pipedrive Finops](https://apis.io/finops/pipedrive/pipedrive-finops/)
 
-#### Tags
+## Where to find this API
 
-- Organizations
-- Companies
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Organizations)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [OpenAPI](openapi/pipedrive-v2-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v2.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v2.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Pipedrive Activities API
-
-Manage activities (calls, meetings, emails, tasks, deadlines) scheduled against deals, persons, or organizations.
-
-#### Tags
-
-- Activities
-- Tasks
-- Calendar
-
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Activities)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [OpenAPI](openapi/pipedrive-v2-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v2.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v2.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Pipedrive Pipelines API
-
-Manage pipelines — the top-level sales process containers grouping ordered stages.
-
-#### Tags
-
-- Pipelines
-
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Pipelines)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [OpenAPI](openapi/pipedrive-v2-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v2.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v2.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Pipedrive Stages API
-
-Manage stages within pipelines and the per-stage probability and ordering used to compute weighted forecasts.
-
-#### Tags
-
-- Stages
-
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Stages)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [OpenAPI](openapi/pipedrive-v2-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v2.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v2.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Pipedrive Products API
-
-Manage product catalog entries (SKU, price, currency variants) attached to deals as line items.
-
-#### Tags
-
-- Products
-- Catalog
-
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Products)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [OpenAPI](openapi/pipedrive-v2-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v2.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v2.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Pipedrive Notes API
-
-Add and retrieve free-form notes attached to deals, persons, organizations, and leads.
-
-#### Tags
-
-- Notes
-
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Notes)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Pipedrive Files API
-
-Upload and link files (contracts, proposals, attachments) to deals, persons, and organizations.
-
-#### Tags
-
-- Files
-- Attachments
-
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Files)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Pipedrive Mailbox API
-
-Read mailbox messages and threads synced via the Pipedrive Smart Email Bcc and 2-way email sync features.
-
-#### Tags
-
-- Mailbox
-- Email
-
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Mailbox)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Pipedrive Calls API
-
-Log call activities and connect with telephony providers via the Caller integration framework.
-
-#### Tags
-
-- Calls
-- Telephony
-
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/CallLogs)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Pipedrive Users API
-
-Manage Pipedrive users (sales reps, managers, admins) and their activation state.
-
-#### Tags
-
-- Users
-- Seats
-
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Users)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [OpenAPI](openapi/pipedrive-v2-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v2.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v2.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Pipedrive Permissions API
-
-Manage user roles and permission sets that govern visibility across deals, persons, and organizations.
-
-#### Tags
-
-- Permissions
-- Roles
-- Groups
-
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Roles)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Pipedrive Filters API
-
-Manage saved filters (saved query / view definitions) used across lists and reports.
-
-#### Tags
-
-- Filters
-- Saved Views
-
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Filters)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Pipedrive Goals API
-
-Set, retrieve, and report on user / team / pipeline goals (deal count, won value, weighted value).
-
-#### Tags
-
-- Goals
-- Forecasting
-
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Goals)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Pipedrive Subscriptions API
-
-Manage recurring revenue subscriptions attached to a deal — schedule, cancellation, and renewal tracking.
-
-#### Tags
-
-- Subscriptions
-- Recurring
-
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Subscriptions)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Pipedrive Projects API
-
-Manage post-sale projects and tasks linked to a closed-won deal in the Pipedrive Projects (delivery) module.
-
-#### Tags
-
-- Projects
-- Delivery
-
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Projects)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [OpenAPI](openapi/pipedrive-v2-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v2.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v2.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Pipedrive Custom Fields API
-
-Read and manage custom field definitions on Deals, Persons, Organizations, Products, and Leads.
-
-#### Tags
-
-- Custom Fields
-- Metadata
-
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/DealFields)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [OpenAPI](openapi/pipedrive-v2-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v2.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v2.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Pipedrive Webhooks API
-
-Subscribe to Pipedrive events (deal.added, deal.updated, person.added, activity.added) and receive HTTP callbacks for downstream automation.
-
-#### Tags
-
-- Webhooks
-- Events
-
-#### Properties
-
-- [API Reference](https://developers.pipedrive.com/docs/api/v1/Webhooks)
-- [Documentation](https://pipedrive.readme.io/docs/guide-for-webhooks-v2)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [AsyncAPI](asyncapi/pipedrive-webhooks-v2-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-
-### Pipedrive Marketplace App API
-
-OAuth 2 endpoints, app distribution, and embedded UI extensions (panels, modals, link actions) for building Pipedrive Marketplace apps.
-
-#### Tags
-
-- Marketplace
-- OAuth
-- Apps
-
-#### Properties
-
-- [Documentation](https://developers.pipedrive.com/docs/api/v1/oauth2)
-- [OpenAPI](openapi/pipedrive-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pipedrive-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pipedrive-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [LinkedIn](https://www.linkedin.com/company/pipedrive)
 - [Website](https://www.pipedrive.com/)
 - [Documentation](https://developers.pipedrive.com/)
-- [API Reference](https://developers.pipedrive.com/docs/api/v1)
+- [API reference](https://developers.pipedrive.com/docs/api/v1)
 - [Pricing](https://www.pipedrive.com/en/pricing)
-- [Login](https://app.pipedrive.com/auth/login)
-- [Status Page](https://status.pipedrive.com/)
-- [Blog](https://www.pipedrive.com/en/blog)
 - [Support](https://support.pipedrive.com/)
-- [GitHub Organization](https://github.com/pipedrive)
-- [Privacy Policy](https://www.pipedrive.com/en/privacy)
-- [Terms of Service](https://www.pipedrive.com/en/terms-of-service)
-- [Authentication](https://pipedrive.readme.io/docs/core-api-concepts-authentication)
-- [Rate Limits](https://pipedrive.readme.io/docs/core-api-concepts-rate-limiting)
-- [Webhooks](https://developers.pipedrive.com/docs/api/v1/Webhooks)
-- [Plans](plans/pipedrive-plans-pricing.yml)
-- [Rate Limits](rate-limits/pipedrive-rate-limits.yml)
-- [Fin Ops](finops/pipedrive-finops.yml)
-- [Features](undefined)
-- [L L Ms Txt](https://developers.pipedrive.com/llms.txt)
+- [Blog](https://www.pipedrive.com/en/blog)
+- [Terms of service](https://www.pipedrive.com/en/terms-of-service)
+- [Privacy policy](https://www.pipedrive.com/en/privacy)
+- [GitHub](https://github.com/pipedrive)
+- [Status](https://status.pipedrive.com/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 53.0** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 55.4 |
+| Contract quality | 59.1 |
+| Contract governance | 11.4 |
+| Operational transparency | 57.9 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 69.7 |
+
+**Agent readiness 29.3** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | mostly |
+
+**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pipedrive/](https://apis.io/providers/pipedrive/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Pipedrive: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/pipedrive/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
