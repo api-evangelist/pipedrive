@@ -112,13 +112,13 @@ Everything profiled for Pipedrive is published on APIs.io rather than in this re
 - [Pipedrive Users API](https://apis.io/apis/pipedrive/pipedrive-users-api/) — Users are people with access to your Pipedrive account. A user may belong to one or many Pipedrive accounts, so deleting a user from one Pipedrive account…
 - [Pipedrive Webhooks API](https://apis.io/apis/pipedrive/pipedrive-webhooks-api/) — See <a href="https://pipedrive.readme.io/docs/guide-for-webhooks-v2?ref=api_reference" target="_blank" rel="noopener noreferrer">the guide for Webhooks</a>…
 - [Pipedrive OAUTH API](https://apis.io/apis/pipedrive/pipedrive-oauth-api/) — Using OAuth 2.0 is necessary for developing apps that are available in the Pipedrive Marketplace. Authorization via OAuth 2.0 is a well-known and stable way…
-- [Pipedrive Activity Types API](https://apis.io/apis/pipedrive/pipedrive-activity-types-api/) — Activity types represent different kinds of activities that can be stored.
+- [Pipedrive Activity Types API](https://apis.io/apis/pipedrive/pipedrive-activity-types-api/) — Activity types represent different kinds of activities that can be stored. Each activity type is presented to the user with an icon and a name.…
 - [Pipedrive Call Logs API](https://apis.io/apis/pipedrive/pipedrive-call-logs-api/) — Call logs describe the outcome of a phone call managed by an integrated provider. Since these logs are also considered activities, they can be associated…
-- [Pipedrive Lead Fields API](https://apis.io/apis/pipedrive/pipedrive-lead-fields-api/) — Lead fields represent the near-complete schema for a lead in the context of the company of the authorized user.
+- [Pipedrive Lead Fields API](https://apis.io/apis/pipedrive/pipedrive-lead-fields-api/) — Lead fields represent the near-complete schema for a lead in the context of the company of the authorized user. Each company can have a different schema for…
 - [Pipedrive Lead Sources API](https://apis.io/apis/pipedrive/pipedrive-lead-sources-api/) — A lead source indicates where your lead came from. Currently, these are the possible lead sources: `Manually created`, `Deal`, `Web forms`, `Prospector`,…
-- [Pipedrive Organization Fields API](https://apis.io/apis/pipedrive/pipedrive-organization-fields-api/) — Organization fields represent the near-complete schema for an organization in the context of the company of the authorized user.
-- [Pipedrive Permission Sets API](https://apis.io/apis/pipedrive/pipedrive-permission-sets-api/) — Permission sets define what users in the account can do: which actions they are allowed to perform and which features they can access.
-- [Pipedrive Product Fields API](https://apis.io/apis/pipedrive/pipedrive-product-fields-api/) — Product fields represent the near-complete schema for a product in the context of the company of the authorized user.
+- [Pipedrive Organization Fields API](https://apis.io/apis/pipedrive/pipedrive-organization-fields-api/) — Organization fields represent the near-complete schema for an organization in the context of the company of the authorized user. Each company can have a…
+- [Pipedrive Permission Sets API](https://apis.io/apis/pipedrive/pipedrive-permission-sets-api/) — Permission sets define what users in the account can do: which actions they are allowed to perform and which features they can access. Permission sets are…
+- [Pipedrive Product Fields API](https://apis.io/apis/pipedrive/pipedrive-product-fields-api/) — Product fields represent the near-complete schema for a product in the context of the company of the authorized user. Each company can have a different…
 - [Pipedrive Project Phases API](https://apis.io/apis/pipedrive/pipedrive-project-phases-api/) — Project phases represent the stages within a project board. Each phase belongs to a board and defines a step in the project workflow.
 - [Pipedrive Project Templates API](https://apis.io/apis/pipedrive/pipedrive-project-templates-api/) — Project templates allow you to have reusable and dynamic structure to simplify creation of a project. Project template can contain information about…
 - [Pipedrive User Settings API](https://apis.io/apis/pipedrive/pipedrive-user-settings-api/) — View user settings.
@@ -164,12 +164,6 @@ Individual events and webhooks the provider emits.
 - [create.person](https://apis.io/channels/pipedrive/create-person/)
 - …and 23 more published on APIs.io
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/pipedrive/](https://apis.io/graphqls/pipedrive/pipedrive-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -207,11 +201,43 @@ Postman and Open Collection request collections.
 - [Pipedrive API v1 Activities Notes API](https://apis.io/collections/pipedrive/open-pipedrive-notes-api/)
 - …and 73 more published on APIs.io
 
-#### Governance rules (1)
+#### Overlays (48)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Pipedrive Activities Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-activities-api-phrasing-overlay/)
+- [Pipedrive Activity Types Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-activity-types-api-phrasing-overlay/)
+- [Pipedrive Activityfields Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-activityfields-api-phrasing-overlay/)
+- [Pipedrive Beta Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-beta-api-phrasing-overlay/)
+- [Pipedrive Billing Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-billing-api-phrasing-overlay/)
+- [Pipedrive Call Logs Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-call-logs-api-phrasing-overlay/)
+- [Pipedrive Channels Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-channels-api-phrasing-overlay/)
+- [Pipedrive Currencies Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-currencies-api-phrasing-overlay/)
+- [Pipedrive Dealfields Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-dealfields-api-phrasing-overlay/)
+- [Pipedrive Dealinstallments Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-dealinstallments-api-phrasing-overlay/)
+- [Pipedrive Dealproducts Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-dealproducts-api-phrasing-overlay/)
+- [Pipedrive Deals Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-deals-api-phrasing-overlay/)
+- [Pipedrive Files Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-files-api-phrasing-overlay/)
+- [Pipedrive Filters Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-filters-api-phrasing-overlay/)
+- [Pipedrive Goals Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-goals-api-phrasing-overlay/)
+- [Pipedrive Itemsearch Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-itemsearch-api-phrasing-overlay/)
+- [Pipedrive Lead Fields Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-lead-fields-api-phrasing-overlay/)
+- [Pipedrive Lead Sources Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-lead-sources-api-phrasing-overlay/)
+- [Pipedrive Leadlabels Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-leadlabels-api-phrasing-overlay/)
+- [Pipedrive Leads Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-leads-api-phrasing-overlay/)
+- [Pipedrive Legacyteams Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-legacyteams-api-phrasing-overlay/)
+- [Pipedrive Mailbox Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-mailbox-api-phrasing-overlay/)
+- [Pipedrive Meetings Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-meetings-api-phrasing-overlay/)
+- [Pipedrive Notefields Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-notefields-api-phrasing-overlay/)
+- [Pipedrive Notes Api Phrasing Overlay](https://apis.io/overlays/pipedrive/pipedrive-notes-api-phrasing-overlay/)
+- …and 23 more published on APIs.io
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Pipedrive — asyncapi rules](https://apis.io/rules/pipedrive/pipedrive-asyncapi-spectral-rules/)
+- [Pipedrive API Rules](https://apis.io/rules/pipedrive/pipedrive-rules/)
 
 #### Security (2)
 
@@ -262,18 +288,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 53.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 55.3** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 55.4 |
-| Contract quality | 59.1 |
+| Contract quality | 62.7 |
 | Contract governance | 11.4 |
-| Operational transparency | 57.9 |
+| Operational transparency | 54.8 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 69.7 |
+| Access clarity | 83.0 |
 
-**Agent readiness 29.3** — agent-ready
+**Agent readiness 28.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -286,7 +312,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -298,8 +324,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 23.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pipedrive/](https://apis.io/providers/pipedrive/).
 
